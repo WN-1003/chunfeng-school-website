@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>教育教学 - 春风学校</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .curriculum-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .curriculum-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+            transition: transform 0.3s;
+        }
+        .curriculum-card:hover {
+            transform: translateY(-5px);
+        }
+        .card-header {
+            background-color: var(--secondary-color);
+            color: #fff;
+            padding: 20px;
+            text-align: center;
+        }
+        .card-header h4 {
+            font-size: 20px;
+            margin: 0;
+        }
+        .card-body {
+            padding: 25px;
+        }
+        .card-body ul {
+            list-style: none;
+        }
+        .card-body li {
+            margin-bottom: 12px;
+            padding-left: 20px;
+            position: relative;
+            color: var(--light-text);
+        }
+        .card-body li::before {
+            content: '•';
+            color: var(--primary-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+        .teacher-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 30px;
+        }
+        .teacher-card {
+            background: #fff;
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            border: 1px solid #eee;
+        }
+        .teacher-img {
+            height: 200px;
+            background-color: #f0f0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #ccc;
+        }
+        .teacher-info {
+            padding: 20px;
+        }
+        .teacher-info h4 {
+            color: var(--text-color);
+            margin-bottom: 5px;
+        }
+        .teacher-info span {
+            display: block;
+            color: var(--primary-color);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+        .teacher-info p {
+            font-size: 14px;
+            color: var(--light-text);
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">春风学校</a></h1>
+                <p>DEZHOU CHUNFENG GIRLS SCHOOL</p>
+            </div>
+            <nav class="main-nav">
+                <button class="mobile-menu-toggle" aria-label="切换菜单">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">学校概况</a></li>
+                    <li><a href="academics.html" class="active">教育教学</a></li>
+                    <li><a href="life.html">德育管理</a></li>
+                    <li><a href="admissions.html">招生就业</a></li>
+                    <li><a href="contact.html" class="btn-contact">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h2>教育教学</h2>
+            <p>文化+技能+素养，全方位提升女性竞争力</p>
+        </div>
+    </section>
+
+    <!-- 课程体系 -->
+    <section class="content-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>多维度课程设计</h2>
+                <p>打破传统职校单一技能局限，构建三维培养模式</p>
+            </div>
+            
+            <div class="curriculum-grid">
+                <!-- 职业技能课 -->
+                <div class="curriculum-card">
+                    <div class="card-header" style="background-color: #4A6fa5;">
+                        <i class="fas fa-laptop-code" style="font-size: 30px; margin-bottom: 10px;"></i>
+                        <h4>职业技能课</h4>
+                    </div>
+                    <div class="card-body">
+                        <p style="margin-bottom: 15px; font-size: 14px;">紧跟市场需求，注重实操演练，确保学生毕业即就业。</p>
+                        <ul>
+                            <li><strong>电子商务</strong>：网店运营、短视频制作、直播带货实训</li>
+                            <li><strong>平面设计</strong>：PS/AI软件应用、品牌视觉设计、排版印刷</li>
+                            <li><strong>计算机应用</strong>：办公自动化、基础编程逻辑</li>
+                            <li><strong>学前教育</strong>：幼儿保育、手工制作、钢琴伴奏基础</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 礼仪素养课 -->
+                <div class="curriculum-card">
+                    <div class="card-header" style="background-color: #D48FA3;">
+                        <i class="fas fa-female" style="font-size: 30px; margin-bottom: 10px;"></i>
+                        <h4>礼仪素养课</h4>
+                    </div>
+                    <div class="card-body">
+                        <p style="margin-bottom: 15px; font-size: 14px;">塑造优雅气质，提升沟通能力，培养自信独立的现代女性。</p>
+                        <ul>
+                            <li><strong>形体训练</strong>：站姿、走姿、坐姿矫正，瑜伽塑形</li>
+                            <li><strong>商务礼仪</strong>：职场着装、接待礼仪、餐桌礼仪</li>
+                            <li><strong>沟通技巧</strong>：演讲与口才、职场沟通艺术、情绪管理</li>
+                            <li><strong>化妆与形象</strong>：日常妆容技巧、个人形象设计</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- 生活管理课 -->
+                <div class="curriculum-card">
+                    <div class="card-header" style="background-color: #6c757d;">
+                        <i class="fas fa-home" style="font-size: 30px; margin-bottom: 10px;"></i>
+                        <h4>生活管理课</h4>
+                    </div>
+                    <div class="card-body">
+                        <p style="margin-bottom: 15px; font-size: 14px;">传授实用生活技能，培养经营幸福生活的能力。</p>
+                        <ul>
+                            <li><strong>基础理财</strong>：个人记账、消费规划、理财观念启蒙</li>
+                            <li><strong>健康饮食</strong>：营养搭配、健康烹饪基础、食品安全</li>
+                            <li><strong>家居收纳</strong>：空间整理术、衣物收纳技巧</li>
+                            <li><strong>安全教育</strong>：女性自我防护、急救常识</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 师资力量 -->
+    <section class="content-section" style="background-color: #f9f9f9; padding-top: 60px;">
+        <div class="container">
+            <div class="section-title">
+                <h2>复合型师资团队</h2>
+                <p>外聘专家与行业精英强强联合</p>
+            </div>
+
+            <div class="teacher-grid">
+                <div class="teacher-card">
+                    <div class="teacher-img">
+                        <i class="fas fa-user-tie" style="font-size: 60px;"></i>
+                    </div>
+                    <div class="teacher-info">
+                        <h4>张老师</h4>
+                        <span>电商运营专家</span>
+                        <p>拥有10年电商实战经验，曾任知名电商企业运营总监。</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-img">
+                        <i class="fas fa-user-tie" style="font-size: 60px;"></i>
+                    </div>
+                    <div class="teacher-info">
+                        <h4>李老师</h4>
+                        <span>高级礼仪培训师</span>
+                        <p>IPA国际注册高级礼仪培训师，专注于女性形象塑造。</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-img">
+                        <i class="fas fa-user-tie" style="font-size: 60px;"></i>
+                    </div>
+                    <div class="teacher-info">
+                        <h4>王老师</h4>
+                        <span>平面设计讲师</span>
+                        <p>资深视觉设计师，指导学生多次获得省级技能大赛奖项。</p>
+                    </div>
+                </div>
+                <div class="teacher-card">
+                    <div class="teacher-img">
+                        <i class="fas fa-user-tie" style="font-size: 60px;"></i>
+                    </div>
+                    <div class="teacher-info">
+                        <h4>文化课教研组</h4>
+                        <span>外聘轮值团队</span>
+                        <p>引入重点中学优秀教师资源，确保文化课教学质量。</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>联系我们</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 地址：山东省德州市XX区XX路XX号</p>
+                <p><i class="fas fa-phone"></i> 电话：0534-XXXXXXX</p>
+                <p><i class="fas fa-envelope"></i> 邮箱：info@chunfeng.edu.cn</p>
+            </div>
+            <div class="footer-col">
+                <h4>快速链接</h4>
+                <ul>
+                    <li><a href="admissions.html">招生简章</a></li>
+                    <li><a href="#">校园动态</a></li>
+                    <li><a href="#">校长信箱</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>关注我们</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-weibo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 德州春风女子学校 版权所有</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

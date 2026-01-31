@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>联系我们 - 春风学校</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .contact-container {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+        }
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        .contact-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 30px;
+        }
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background-color: var(--accent-color);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary-color);
+            font-size: 20px;
+            margin-right: 20px;
+            flex-shrink: 0;
+        }
+        .contact-detail h4 {
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: var(--secondary-color);
+        }
+        .contact-detail p {
+            color: var(--light-text);
+        }
+        .map-container {
+            flex: 1;
+            min-width: 300px;
+            height: 400px;
+            background-color: #eee;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #999;
+            position: relative;
+        }
+        .faq-section {
+            margin-top: 60px;
+        }
+        .faq-item {
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            overflow: hidden;
+        }
+        .faq-question {
+            padding: 15px 20px;
+            background-color: #f9f9f9;
+            font-weight: 600;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-question:hover {
+            background-color: #f0f0f0;
+        }
+        .faq-answer {
+            padding: 20px;
+            border-top: 1px solid #eee;
+            color: var(--light-text);
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">春风学校</a></h1>
+                <p>DEZHOU CHUNFENG GIRLS SCHOOL</p>
+            </div>
+            <nav class="main-nav">
+                <button class="mobile-menu-toggle" aria-label="切换菜单">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">学校概况</a></li>
+                    <li><a href="academics.html">教育教学</a></li>
+                    <li><a href="life.html">德育管理</a></li>
+                    <li><a href="admissions.html">招生就业</a></li>
+                    <li><a href="contact.html" class="active">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h2>联系我们</h2>
+            <p>随时为您解答疑问，欢迎来校参观</p>
+        </div>
+    </section>
+
+    <!-- 联系方式与地图 -->
+    <section class="content-section">
+        <div class="container">
+            <div class="contact-container">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div class="contact-detail">
+                            <h4>学校地址</h4>
+                            <p>山东省德州市XX区XX路XX号</p>
+                            <p style="font-size: 13px; color: #999; margin-top: 5px;">（距离德州东站约XX公里，可乘坐XX路公交车直达）</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone-alt"></i></div>
+                        <div class="contact-detail">
+                            <h4>招生咨询热线</h4>
+                            <p>0534-XXXXXXX</p>
+                            <p>138-XXXX-XXXX（张老师）</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fab fa-weixin"></i></div>
+                        <div class="contact-detail">
+                            <h4>官方微信</h4>
+                            <p>搜索公众号：德州春风女子学校</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div class="contact-detail">
+                            <h4>接待时间</h4>
+                            <p>周一至周日：08:00 - 17:30</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <!-- 这里可以嵌入百度地图或高德地图的iframe -->
+                    <div style="text-align: center;">
+                        <i class="fas fa-map" style="font-size: 48px; margin-bottom: 10px;"></i>
+                        <p>此处显示电子地图</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 常见问题 (FAQ) -->
+            <div class="faq-section">
+                <div class="section-title">
+                    <h2>家长常见问题解答</h2>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q1：学校的封闭式管理具体是怎样的？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>我们实行全天候封闭管理，学生周一至周五不得随意出校，周末离校需家长通过电话或微信确认。校园内24小时有保安巡逻，宿舍每晚都有老师值班查寝，确保学生安全。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q2：600元的生活费真的够用吗？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>完全够用。这600元包含了每日三餐（两荤一素一汤标准）、宿舍水电费以及基本的日用品（如卫生纸、洗衣液等）。学校食堂由校方直接管理，非营利性质，物美价廉。</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Q3：孩子毕业后工作好找吗？</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>学校坚持“校企合作、订单培养”的模式，与多家本地及周边城市的企业建立了长期合作关系。学生入学即签订就业推荐协议，毕业生就业率常年保持在95%以上。</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>联系我们</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 地址：山东省德州市XX区XX路XX号</p>
+                <p><i class="fas fa-phone"></i> 电话：0534-XXXXXXX</p>
+                <p><i class="fas fa-envelope"></i> 邮箱：info@chunfeng.edu.cn</p>
+            </div>
+            <div class="footer-col">
+                <h4>快速链接</h4>
+                <ul>
+                    <li><a href="admissions.html">招生简章</a></li>
+                    <li><a href="#">校园动态</a></li>
+                    <li><a href="#">校长信箱</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>关注我们</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-weibo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 德州春风女子学校 版权所有</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

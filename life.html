@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>德育管理 - 春风学校</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        .management-feature {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 60px;
+        }
+        .management-feature:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+        .feature-text {
+            flex: 1;
+        }
+        .feature-text h3 {
+            font-size: 28px;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        .feature-text h3::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 50px;
+            height: 3px;
+            background-color: var(--primary-color);
+        }
+        .feature-img {
+            flex: 1;
+            height: 300px;
+            background-color: #eee;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+        }
+        .testimonial-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .testimonial-card {
+            background: #fff;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            position: relative;
+        }
+        .testimonial-card::before {
+            content: '\201C';
+            font-family: serif;
+            font-size: 60px;
+            color: var(--primary-color);
+            opacity: 0.2;
+            position: absolute;
+            top: 10px;
+            left: 20px;
+        }
+        .testimonial-text {
+            font-style: italic;
+            color: #555;
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+        .author-avatar {
+            width: 50px;
+            height: 50px;
+            background-color: #ddd;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .author-info h5 {
+            margin: 0;
+            color: var(--text-color);
+        }
+        .author-info span {
+            font-size: 12px;
+            color: #999;
+        }
+        @media (max-width: 768px) {
+            .management-feature, .management-feature:nth-child(even) {
+                flex-direction: column;
+            }
+            .feature-img {
+                width: 100%;
+                height: 250px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 顶部导航 -->
+    <header class="site-header">
+        <div class="container">
+            <div class="logo">
+                <h1><a href="index.html">春风学校</a></h1>
+                <p>DEZHOU CHUNFENG GIRLS SCHOOL</p>
+            </div>
+            <nav class="main-nav">
+                <button class="mobile-menu-toggle" aria-label="切换菜单">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-links">
+                    <li><a href="index.html">首页</a></li>
+                    <li><a href="about.html">学校概况</a></li>
+                    <li><a href="academics.html">教育教学</a></li>
+                    <li><a href="life.html" class="active">德育管理</a></li>
+                    <li><a href="admissions.html">招生就业</a></li>
+                    <li><a href="contact.html" class="btn-contact">联系我们</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- 页面标题 -->
+    <section class="page-header">
+        <div class="container">
+            <h2>德育管理</h2>
+            <p>安全与成长并重，打造温馨和谐的校园生活</p>
+        </div>
+    </section>
+
+    <!-- 管理模式 -->
+    <section class="content-section">
+        <div class="container">
+            
+            <!-- 特色1：封闭式管理 -->
+            <div class="management-feature">
+                <div class="feature-text">
+                    <h3>精细化封闭管理</h3>
+                    <p>学校实行全封闭式军事化管理，严格控制校园出入。这一模式不仅最大程度地保障了学生的人身安全，还有效减少了外界不良因素的干扰，帮助学生养成规律的作息习惯。</p>
+                    <ul class="about-list" style="margin-top: 20px;">
+                        <li><i class="fas fa-check"></i> 24小时保安巡逻与全覆盖监控系统</li>
+                        <li><i class="fas fa-check"></i> 宿舍每晚配备专职值班教师</li>
+                        <li><i class="fas fa-check"></i> 严格的请销假制度与家校联系机制</li>
+                    </ul>
+                </div>
+                <div class="feature-img">
+                    <div style="text-align: center; color: #999;">
+                        <i class="fas fa-shield-alt" style="font-size: 60px; margin-bottom: 10px;"></i>
+                        <p>校园安保展示</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 特色2：互助文化 -->
+            <div class="management-feature">
+                <div class="feature-text">
+                    <h3>温暖的互助文化</h3>
+                    <p>在春风学校，“同学”不仅是学习的伙伴，更是生活的家人。学校大力推行“以老带新”的互助机制，高年级学生主动帮助新生适应环境，分享学习笔记和生活经验。</p>
+                    <p>这种友好的校园氛围，消除了新生的陌生感和孤独感，培养了学生的同理心与团队协作精神，让每一位女孩都能在爱中成长。</p>
+                </div>
+                <div class="feature-img">
+                    <div style="text-align: center; color: #999;">
+                        <i class="fas fa-hands-helping" style="font-size: 60px; margin-bottom: 10px;"></i>
+                        <p>学生活动剪影</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 家长反馈 -->
+    <section class="content-section" style="background-color: #fcfcfc; padding-top: 60px;">
+        <div class="container">
+            <div class="section-title">
+                <h2>家长与学生反馈</h2>
+                <p>真实的改变，是我们最好的口碑</p>
+            </div>
+
+            <div class="testimonial-grid">
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        “孩子以前在家里从不做家务，来春风学校半年后，放假回家竟然主动帮我洗菜做饭，还制定了详细的学习计划。看到她变得这么懂事、自律，作为家长我真的非常欣慰！”
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user" style="color: #fff;"></i></div>
+                        <div class="author-info">
+                            <h5>刘女士</h5>
+                            <span>2022级学生家长</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        “这里的老师像大姐姐一样，不仅教我们专业技能，还教我们怎么穿衣搭配、怎么待人接物。现在我对自己更有信心了，也交到了很多好朋友。”
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user" style="color: #fff;"></i></div>
+                        <div class="author-info">
+                            <h5>王晓雅</h5>
+                            <span>2023级电商班学生</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <p class="testimonial-text">
+                        “当初选择这所学校，主要是看中它的安全管理。每个月600元的生活费包干制也非常实在，孩子在学校吃得好、住得好，我们在外面打工也放心。”
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar"><i class="fas fa-user" style="color: #fff;"></i></div>
+                        <div class="author-info">
+                            <h5>张先生</h5>
+                            <span>2021级学生家长</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-col">
+                <h4>联系我们</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 地址：山东省德州市XX区XX路XX号</p>
+                <p><i class="fas fa-phone"></i> 电话：0534-XXXXXXX</p>
+                <p><i class="fas fa-envelope"></i> 邮箱：info@chunfeng.edu.cn</p>
+            </div>
+            <div class="footer-col">
+                <h4>快速链接</h4>
+                <ul>
+                    <li><a href="admissions.html">招生简章</a></li>
+                    <li><a href="#">校园动态</a></li>
+                    <li><a href="#">校长信箱</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>关注我们</h4>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-weixin"></i></a>
+                    <a href="#"><i class="fab fa-weibo"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 德州春风女子学校 版权所有</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
